@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Business English Quiz 2 — Units 1, 3, 5</title>
+<meta name="claude:search" content="Квиз по бизнес-английскому (Business Advantage Intermediate), Units 1, 3, 5, в стиле авиакомпании: табло вылетов, посадочный талон с именем и классом по результату. 24 вопроса по 30 секунд, штампы, серия ответов, таблица лидеров и разбор.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1020">
+<style>
+:root{--page:#0a1020;--pageink:#e9eefb;--board:#0a1020;--amber:#ffc233;--card:#f6f8fb;--ink:#0f1a33;--mute:#5b6784;--line:#c9d2e4;--opt:#e9eef7;--red:#e8453c;--ok:#12794a;--okbg:#d3f0df;--bad:#b3261e;--badbg:#fadcd8;--mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--page:#d9e2ef;--pageink:#0f1a33}}
+:root[data-theme="light"]{--page:#d9e2ef;--pageink:#0f1a33}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(rgba(127,150,200,.07) 1px,transparent 1px) 0 0/100% 44px,var(--page)}
+main{max-width:700px;margin:0 auto;padding:18px 16px 56px}
+.top{display:flex;justify-content:space-between;align-items:center;font:600 13px var(--mono);color:var(--pageink);margin:2px 2px 14px;letter-spacing:.04em}
+.top b{color:var(--amber)}
+h2{font:800 20px/1.2 system-ui,sans-serif;margin:26px 0 10px}
+.card{background:var(--card);border-radius:18px;padding:24px;box-shadow:0 10px 0 rgba(0,0,0,.22),0 24px 50px rgba(0,0,0,.25);overflow:hidden}
+.mute{color:var(--mute)}
+button,input{font:inherit}button{cursor:pointer}
+.btn{background:var(--amber);color:#0a1020;border:0;border-radius:10px;padding:14px 24px;font-weight:800;box-shadow:0 4px 0 #b98300}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #b98300}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none;padding:12px 18px}
+.btn:focus-visible,.opt:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+/* split-flap */
+#flip{margin:2px 0 16px}
+.fr{display:flex;gap:3px;margin-bottom:5px}
+.t{position:relative;width:min(34px,9.5vw);height:min(48px,13vw);background:var(--board);color:var(--amber);border-radius:5px;display:grid;place-items:center;font:700 min(26px,7vw) var(--mono);animation:fl .5s both}
+.t::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:rgba(0,0,0,.65)}
+.t.sp{background:transparent}.t.sp::after{display:none}
+@keyframes fl{0%{transform:rotateX(-90deg);opacity:0}100%{transform:none;opacity:1}}
+.facts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px;padding:0;list-style:none}
+.facts li{border:1.5px dashed var(--line);border-radius:8px;padding:4px 10px;font:600 13px var(--mono)}
+label{display:block;font:700 13px var(--mono);letter-spacing:.04em;margin-bottom:6px;color:var(--mute)}
+input[type=text]{width:100%;border:0;border-bottom:3px solid var(--ink);background:var(--opt);color:var(--ink);border-radius:8px 8px 0 0;padding:14px;font-size:20px;font-weight:700;margin-bottom:18px}
+/* board hud */
+.hud{display:flex;align-items:center;gap:10px;background:var(--board);color:var(--amber);margin:-24px -24px 18px;padding:14px 20px;font-family:var(--mono)}
+.who{flex:1;min-width:0;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.who small{display:block;font-weight:500;color:#9db0d8;font-size:12px}
+.chip{background:rgba(255,255,255,.1);border-radius:6px;padding:3px 8px;font-weight:700;font-size:13px;white-space:nowrap}
+.chip.hot{background:var(--amber);color:#0a1020}
+.ring{position:relative;width:52px;height:52px;flex:none}
+.ring svg{transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:5}
+.ring .bg{stroke:rgba(255,255,255,.15)}
+.ring .fg{stroke:var(--amber);stroke-linecap:round;stroke-dasharray:138.2;transition:stroke-dashoffset 1s linear,stroke .3s}
+.ring.low .fg{stroke:var(--red)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:16px}
+.ring.low b{color:#ff7a70}
+.dots{display:flex;gap:3px;margin-bottom:18px}
+.dots i{flex:1;height:6px;border-radius:3px;background:var(--opt)}
+.dots i.ok{background:var(--ok)}.dots i.no{background:var(--bad)}.dots i.cur{background:var(--amber);box-shadow:0 0 0 2px var(--board)}
+.sec{font:600 13px var(--mono);color:var(--mute);margin-bottom:6px}
+.q{font:700 21px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0 0 18px}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--opt);color:var(--ink);border:2px solid transparent;border-left:6px solid var(--ink);border-radius:8px;padding:12px 14px;margin-bottom:10px;transition:transform .12s,border-color .12s}
+.opt:not(:disabled):hover{border-color:var(--ink);transform:translateX(3px)}
+.opt b{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:6px;background:var(--board);color:var(--amber);font:700 15px var(--mono)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.ok b{background:var(--ok);color:#fff}
+.opt.no{background:var(--badbg);border-color:var(--bad)}.opt.no b{background:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.exp{background:var(--opt);border-radius:10px;padding:14px;margin:14px 0;font-size:15px}
+.exp strong{display:inline-block;border:3px double currentColor;border-radius:6px;padding:1px 10px;margin:0 8px 6px 0;font:800 14px var(--mono);letter-spacing:.06em;text-transform:uppercase;transform:rotate(-5deg);animation:st .3s both}
+.exp strong.ok{color:var(--ok)}.exp strong.no{color:var(--bad)}
+@keyframes st{0%{transform:rotate(-5deg) scale(1.8);opacity:0}100%{transform:rotate(-5deg)}}
+/* boarding pass */
+.pass{display:grid;grid-template-columns:1fr 190px;background:var(--card);border-radius:18px;box-shadow:0 10px 0 rgba(0,0,0,.22),0 24px 50px rgba(0,0,0,.25);overflow:hidden;position:relative}
+.pmain{padding:0 0 20px}
+.pbar{background:var(--board);color:var(--amber);font:700 12px var(--mono);letter-spacing:.06em;padding:12px 20px;display:flex;justify-content:space-between;gap:8px}
+.pbar span:last-child{color:#9db0d8}
+.pbody{padding:16px 20px 0}
+#eh{font:800 24px/1.15 system-ui,sans-serif;margin:0 0 4px;overflow-wrap:anywhere}
+.route{display:flex;align-items:center;gap:10px;margin:16px 0;font:800 26px var(--mono)}
+.route i{flex:1;border-top:3px dotted var(--ink);position:relative;height:0}
+.route i::after{content:"✈";position:absolute;left:50%;top:-14px;transform:translateX(-50%);background:var(--card);padding:0 6px;font-size:20px;font-style:normal}
+.fld{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.fld div small{display:block;font:600 11px var(--mono);color:var(--mute);letter-spacing:.06em}
+.fld div b{font:800 16px var(--mono);overflow-wrap:anywhere}
+.pstub{border-left:3px dashed var(--line);padding:20px 16px;display:flex;flex-direction:column;align-items:center;gap:14px;position:relative;background:var(--opt)}
+.pstub::before,.pstub::after{content:"";position:absolute;left:-12px;width:21px;height:21px;border-radius:50%;background:var(--page)}
+.pstub::before{top:-11px}.pstub::after{bottom:-11px}
+.big{position:relative;width:120px;height:120px}
+.big svg{transform:rotate(-90deg)}
+.big circle{fill:none;stroke-width:11}
+.big .bg{stroke:var(--line)}.big .fg{stroke:var(--red);stroke-linecap:round;stroke-dasharray:339.3;stroke-dashoffset:339.3}
+.big b{position:absolute;inset:0;display:grid;place-items:center;font:800 28px var(--mono)}
+.bar{width:100%;height:46px;background:repeating-linear-gradient(90deg,#0a1020 0 2px,transparent 2px 4px,#0a1020 4px 5px,transparent 5px 8px,#0a1020 8px 11px,transparent 11px 12px)}
+.rest{margin-top:22px}
+#gr{margin:12px 0 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.stat{background:var(--opt);border-radius:10px;padding:10px 6px;text-align:center}
+.stat b{display:block;font:800 22px var(--mono)}
+.stat span{font-size:12px;color:var(--mute)}
+.tb{margin:10px 0}
+.tb div{display:flex;justify-content:space-between;font-size:14px;font-weight:600}
+.tb i{display:block;height:10px;background:var(--opt);border-radius:5px;overflow:hidden;margin-top:4px}
+.tb i u{display:block;height:100%;background:var(--ok);border-radius:5px}
+.lb{list-style:none;margin:0;padding:0;counter-reset:n}
+.lb li{counter-increment:n;display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:8px;font-family:var(--mono);font-size:14px}
+.lb li::before{content:counter(n);width:26px;height:26px;border-radius:6px;background:var(--board);color:var(--amber);display:grid;place-items:center;font-size:13px;font-weight:700;flex:none}
+.lb li.me{background:var(--opt);font-weight:700}
+.lb span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rev{border-top:2px solid var(--opt);padding:14px 0}
+.rev p{margin:4px 0}
+.tag-ok{color:var(--ok);font-weight:700}.tag-no{color:var(--bad);font-weight:700}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+#conf{position:fixed;inset:0;pointer-events:none;z-index:5}
+[hidden]{display:none!important}
+.shake{animation:sh .35s}@keyframes sh{20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+.pop{animation:pp .35s}@keyframes pp{50%{transform:scale(1.04)}}
+@media (prefers-reduced-motion:reduce){.shake,.pop,.t,.exp strong{animation:none}.ring .fg{transition:none}}
+@media (max-width:560px){.pass{grid-template-columns:1fr}.pstub{border-left:0;border-top:3px dashed var(--line);flex-direction:row;justify-content:space-around}.pstub::before{left:-11px;top:-12px}.pstub::after{left:auto;right:-11px;top:-12px;bottom:auto}.bar{width:120px}.stats{grid-template-columns:repeat(2,1fr)}.fld{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<canvas id="conf"></canvas>
+<main>
+<div class="top"><span><b>✈</b> BUSINESS ENGLISH AIRLINES</span><span>GATE BE-24</span></div>
+
+<section id="start" class="card">
+<div id="flip" role="img" aria-label="Business English"></div>
+<p class="mute" style="margin-top:0">Check-in на рейс по темам Business Advantage Intermediate: Units 1, 3, 5 и экзаменационные вопросы.</p>
+<ul class="facts"><li>24 вопроса</li><li>30 сек на ответ</li><li>талон с классом</li><li>лидеры</li></ul>
+<label for="nm">ИМЯ ПАССАЖИРА</label>
+<input type="text" id="nm" maxlength="30" autocomplete="given-name" placeholder="Например, Ильдар">
+<button class="btn" id="go" disabled>Получить посадочный талон</button>
+<p class="mute" id="hint" style="font-size:14px;margin-bottom:0"></p>
+</section>
+
+<section id="play" class="card" hidden>
+<div class="hud">
+<div class="who"><span id="who"></span><small id="cnt"></small></div>
+<span class="chip" id="stk" hidden></span>
+<span class="chip" id="pts"></span>
+<div class="ring" id="ring"><svg width="52" height="52" viewBox="0 0 54 54"><circle class="bg" cx="27" cy="27" r="22"/><circle class="fg" id="fg" cx="27" cy="27" r="22"/></svg><b id="tm"></b></div>
+</div>
+<div class="dots" id="dots"></div>
+<div class="sec" id="sec"></div>
+<p class="q" id="qt"></p>
+<div id="opts"></div>
+<div id="fb" hidden><div class="exp" id="ex"></div><button class="btn" id="nx">Дальше</button></div>
+</section>
+
+<section id="end" hidden>
+<div class="pass">
+<div class="pmain">
+<div class="pbar"><span>BOARDING PASS</span><span id="dt"></span></div>
+<div class="pbody">
+<h1 id="eh"></h1>
+<div class="route"><span>U1</span><i></i><span>U5</span></div>
+<div class="fld"><div><small>ПАССАЖИР</small><b id="pn"></b></div><div><small>КЛАСС</small><b id="cls"></b></div><div><small>РЕЙС</small><b>BE 24</b></div></div>
+<p id="gr" class="mute"></p>
+</div>
+</div>
+<div class="pstub"><div class="big"><svg width="120" height="120" viewBox="0 0 140 140"><circle class="bg" cx="70" cy="70" r="54"/><circle class="fg" id="bf" cx="70" cy="70" r="54"/></svg><b id="pc"></b></div><div class="bar"></div></div>
+</div>
+<div class="card rest">
+<div class="stats" id="st"></div>
+<h2>По темам</h2><div id="tp"></div>
+<h2>Табло лидеров</h2><p class="mute" style="margin:-6px 0 8px;font-size:14px">Хранится в этом браузере, на этом устройстве.</p><ol class="lb" id="lb"></ol>
+<div class="row"><button class="btn" id="again">Новый рейс</button><button class="btn ghost" id="cp">Скопировать результат</button><button class="btn ghost" id="key">Разбор всех вопросов</button><button class="btn ghost" id="chg">Другое имя</button></div>
+<div id="rv" hidden></div>
+</div>
+</section>
+</main>
+<script>
+const Q=[
+["Unit 1 · Hofstede","In a culture with high power distance, employees are most likely to…","accept unequal power and expect clear instructions from managers","challenge every decision made by senior staff","expect all team members to have equal authority","avoid any contact with their boss","High power distance means people accept that power is distributed unequally, so hierarchy and clear direction from the top are normal."],
+["Unit 1 · Hofstede","In a collectivist culture, which decision is most typical?","Choosing a supplier because it is trusted by the employee’s group","Changing jobs to maximise personal salary only","Ignoring the opinions of colleagues","Working alone to stand out from the team","Collectivist cultures put loyalty to the group (family, team, company) before individual goals."],
+["Unit 1 · Hofstede","Which workplace feature best matches a high-masculinity culture?","Competition, achievement and assertiveness","Caring for others and quality of life","Consensus and equal treatment of everyone","Avoiding all conflict","High masculinity values success, ambition and competitiveness; low masculinity values care and relationships."],
+["Unit 1 · Hofstede","Which is typical of a low uncertainty avoidance culture?","People feel comfortable with ambiguity and take risks","People insist on detailed rules for every situation","People avoid any change","People need long written procedures before acting","Low uncertainty avoidance means being relaxed about the unknown and flexible about rules."],
+["Unit 1 · Expatriates","Which package would best reduce culture shock for an expatriate?","Language lessons, cultural training and a mentor in the host country","A higher salary and nothing else","A one-way ticket and a hotel for a night","A list of local restaurants","Support that covers cultural, language and practical needs helps the employee and family adapt."],
+["Unit 1 · Wordlist","The main office that controls a company’s branches in other countries is the ______.","headquarters","franchise","competitor","supplier","Headquarters (HQ) is the central office that manages the organisation’s operations."],
+["Unit 1 · Wordlist","What is culture shock?","A feeling of confusion when living in an unfamiliar culture","A sudden fall in a company’s profits","A change of the company logo","A strike by foreign workers","Culture shock is the disorientation people feel when they move to a place with very different customs."],
+["Exam question 6","Which is the best example of a disruptive technology?","Smartphone cameras replacing compact digital cameras","A faster version of an existing printer","A cheaper office chair","A new colour of a popular phone","Disruptive technologies change the market and displace established products, unlike small improvements."],
+["Exam question 7","Why can start-ups exploit disruptive technology more easily than large firms?","They have fewer existing customers and processes to protect","They always have bigger budgets","They avoid all risk","They never need customers","Large firms focus on current customers and profits, so small new markets seem unattractive to them."],
+["Exam question 8","Which example shows innovation rather than only invention?","A company launches a new battery and sells it to customers","An engineer sketches an idea for a battery","A scientist writes a note about a battery","A prototype stays in a drawer","Innovation turns an invention into practical, commercial value."],
+["Exam question 9","Sales of a shop fall as customers move online. Which response best protects profit margin?","Build an online channel and improve service while controlling costs","Ignore the change and wait","Raise prices without changing anything","Stop investing in the business","Adapting the business model and keeping costs under control protects revenue and margin."],
+["Unit 3 · Herzberg","According to Herzberg, which is a motivator?","Responsibility","Company policy","Working conditions","Job security","Responsibility relates to job content and growth. The others are hygiene factors."],
+["Unit 3 · Herzberg","What happens, according to Herzberg, when hygiene factors are poor?","Employees become dissatisfied","Employees become highly motivated","Employees get more responsibility","Employees feel recognised","Poor hygiene factors cause dissatisfaction, but good ones alone do not create lasting motivation."],
+["Unit 3 · Motivation","An employee works overtime mainly to earn a bonus. This is ______ motivation.","extrinsic","intrinsic","hygiene","spontaneous","Extrinsic motivation depends on an external reward, such as money."],
+["Unit 3 · Appraisal","Which appraisal approach is most likely to motivate staff?","Discussing results, praising achievements and agreeing development goals","Criticising mistakes without any plan","Skipping feedback for a year","Comparing staff publicly","Constructive feedback, recognition and clear goals make appraisal useful."],
+["Unit 3 · Benefits","Which is an example of a fringe benefit?","Subsidised canteen meals or gym membership","The basic monthly salary","A legal requirement to wear a uniform","The employee’s job title","Fringe benefits are extras on top of normal pay."],
+["Unit 3 · Wordlist","What is job sharing?","Two part-time employees share the duties of one full-time job","One employee works two full-time jobs","Employees swap offices every day","A manager does the work of the team","Job sharing divides one full-time position between two people."],
+["Unit 3 · Wordlist","Which situation illustrates a glass ceiling?","Qualified women are repeatedly passed over for senior posts with no formal rule against it","An employee is promoted for good results","A company reduces its prices","A manager works from home","A glass ceiling is an invisible barrier stopping certain groups from reaching top positions."],
+["Exam question 14","Why do organisations forecast future staffing needs in HR planning?","To recruit and train people in advance to meet strategic goals","To reduce the number of managers","To avoid hiring anyone","To change the company name","HR planning matches the number and skills of staff to the business strategy."],
+["Exam question 15","Why is business acumen important for an HR manager?","It links people decisions with the company’s financial and strategic goals","It replaces the need for interpersonal skills","It allows them to ignore the budget","It is only needed in the finance department","HR managers need to understand how people decisions affect the wider business."],
+["Unit 5 · Theory","Which structure groups employees by specialist activity, such as marketing, finance and production?","Functional structure","Divisional structure","Flat structure","Network structure","A functional structure organises people by their area of expertise."],
+["Unit 5 · Theory","What is a main advantage of a matrix structure?","It combines specialist expertise with project focus","It gives every employee a single manager","It removes all reporting lines","It prevents communication between teams","A matrix lets specialists from different functions work together on projects."],
+["Unit 5 · Wordlist","The number of employees a manager directly supervises is the ______.","span of control","chain of command","job title","glass ceiling","Span of control describes how many subordinates report to one manager."],
+["Unit 5 · Case study","Each region uses its own rules, systems and processes, so results differ across the company. What is the problem?","Inconsistency","Duplication of the logo","Overstaffing in HR","Lack of competition","Without common standards, regions work differently, which creates inconsistency and slows coordination."]
+];
+const $=id=>document.getElementById(id),L="ABCD",T=30;
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const grp=q=>/^Unit 1/.test(q[0])?"Unit 1":/^Unit 3/.test(q[0])?"Unit 3":/^Unit 5/.test(q[0])?"Unit 5":"Exam questions";
+const GR=["Unit 1","Unit 3","Unit 5","Exam questions"];
+let name,order,i,score,streak,best,res,left,iv,locked,t0;
+const sh=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+function show(id){["start","play","end"].forEach(s=>$(s).hidden=s!==id);window.scrollTo(0,0)}
+function ready(){const v=$("nm").value.trim();$("go").disabled=!v;return v}
+$("nm").addEventListener("input",ready);
+$("nm").addEventListener("keydown",e=>{if(e.key==="Enter"&&ready())start()});
+const fw=["BUSINESS","ENGLISH"];fw.forEach((w,r)=>{const row=document.createElement("div");row.className="fr";row.setAttribute("aria-hidden","true");w.split("").forEach((ch,k)=>{const s=document.createElement("span");s.className="t";s.textContent=ch;s.style.animationDelay=((r*8+k)*55)+"ms";row.append(s)});$("flip").append(row)});
+const saved=store.get("beq_name");
+if(saved){$("nm").value=saved;const b=store.get("beq_best_"+saved);$("hint").textContent=b!=null?"С возвращением! Ваш лучший результат: "+b+" из "+Q.length+".":"";ready()}
+function start(){name=ready();if(!name)return;store.set("beq_name",name);order=Q.map(q=>({q,opts:sh([q[2],q[3],q[4],q[5]])}));i=0;score=0;streak=0;best=0;res=[];$("who").textContent=name;
+$("dots").innerHTML=Q.map(()=>"<i></i>").join("");show("play");render()}
+function render(){const o=order[i],q=o.q;locked=false;t0=Date.now();
+$("cnt").textContent="Вопрос "+(i+1)+" из "+Q.length;$("pts").textContent="Баллы: "+score;$("sec").textContent=q[0];$("qt").textContent=q[1];$("fb").hidden=true;
+[...$("dots").children].forEach((d,k)=>{d.className=k===i?"cur":d.className==="ok"||d.className==="no"?d.className:""});
+$("opts").innerHTML="";o.opts.forEach((t,k)=>{const b=document.createElement("button");b.className="opt";b.innerHTML="<b>"+L[k]+"</b>";b.append(t);b.onclick=()=>pick(t);$("opts").append(b)});
+left=T;tick();clearInterval(iv);iv=setInterval(()=>{left--;tick();if(left<=0)pick(null)},1000)}
+function tick(){$("tm").textContent=left;$("fg").style.strokeDashoffset=138.2*(1-left/T);$("ring").classList.toggle("low",left<=10)}
+function pick(t){if(locked)return;locked=true;clearInterval(iv);const o=order[i],c=o.q[2],ok=t===c,sec=Math.min(T,Math.round((Date.now()-t0)/1000));
+if(ok){score++;streak++;best=Math.max(best,streak)}else streak=0;res.push({pick:t,ok,sec,g:grp(o.q)});
+$("dots").children[i].className=ok?"ok":"no";$("pts").textContent="Баллы: "+score;$("stk").hidden=streak<2;$("stk").textContent="Серия: "+streak;$("stk").className="chip"+(streak>=3?" hot":"");
+[...$("opts").children].forEach((b,k)=>{b.disabled=true;const v=o.opts[k];if(v===c){b.classList.add("ok");b.classList.add("pop")}else if(v===t){b.classList.add("no");b.classList.add("shake")}});
+$("ex").innerHTML="<strong class='"+(ok?"ok":"no")+"'>"+(t===null?"Время вышло. ":ok?"Верно! ":"Неверно. ")+"</strong>";$("ex").append("Правильный ответ: "+c+". "+o.q[6]);
+$("nx").textContent=i===Q.length-1?"Показать результат":"Дальше";$("fb").hidden=false;$("nx").focus()}
+function next(){if(i<Q.length-1){i++;render()}else finish()}
+function finish(){show("end");const n=Q.length,p=Math.round(score/n*100),tot=res.reduce((a,r)=>a+r.sec,0),skip=res.filter(r=>r.pick===null).length;
+$("eh").textContent="Посадка завершена";$("pn").textContent=name.toUpperCase();$("cls").textContent=p>=90?"FIRST":p>=70?"BUSINESS":p>=50?"ECONOMY":"STANDBY";$("dt").textContent=new Date().toLocaleDateString("ru-RU");
+$("gr").textContent=p>=90?"Отлично! Первый класс: тема усвоена.":p>=70?"Хороший результат. Повторите вопросы, где были ошибки.":p>=50?"Неплохо, но стоит ещё раз пройти Units 1, 3 и 5.":"Лучше повторить теорию и пройти квиз снова.";
+$("pc").textContent="0%";requestAnimationFrame(()=>{$("bf").style.transition="stroke-dashoffset 1.2s ease";$("bf").style.strokeDashoffset=339.3*(1-score/n)});
+let c=0;const cv=setInterval(()=>{c+=Math.max(1,Math.round(p/30));if(c>=p){c=p;clearInterval(cv)}$("pc").textContent=c+"%"},35);
+$("st").innerHTML="";[[score+"/"+n,"верно"],[n-score-skip,"ошибок"],[best,"лучшая серия"],[Math.round(tot/n)+" с","в среднем"]].forEach(a=>{const d=document.createElement("div");d.className="stat";d.innerHTML="<b></b><span></span>";d.firstChild.textContent=a[0];d.lastChild.textContent=a[1];$("st").append(d)});
+$("tp").innerHTML="";GR.forEach(g=>{const r=res.filter(x=>x.g===g),k=r.filter(x=>x.ok).length;if(!r.length)return;const d=document.createElement("div");d.className="tb";d.innerHTML="<div><span></span><span></span></div><i><u></u></i>";d.querySelectorAll("span")[0].textContent=g;d.querySelectorAll("span")[1].textContent=k+" из "+r.length;d.querySelector("u").style.width=(k/r.length*100)+"%";$("tp").append(d)});
+const pb=store.get("beq_best_"+name);if(pb==null||score>pb)store.set("beq_best_"+name,score);
+let lb=store.get("beq_lb")||[];const me={n:name,s:score,t:tot,id:Date.now()};lb.push(me);lb.sort((a,b)=>b.s-a.s||a.t-b.t);lb=lb.slice(0,10);store.set("beq_lb",lb);
+$("lb").innerHTML="";lb.forEach(e=>{const li=document.createElement("li");if(e.id===me.id)li.className="me";li.innerHTML="<span></span><em></em>";li.firstChild.textContent=e.n;li.lastChild.textContent=e.s+"/"+n+" · "+e.t+" с";li.lastChild.style.fontStyle="normal";$("lb").append(li)});
+$("rv").hidden=true;$("key").textContent="Разбор всех вопросов";$("rv").innerHTML="";
+order.forEach((o,k)=>{const r=res[k],d=document.createElement("div");d.className="rev";d.innerHTML='<p class="mute"></p><p><b></b></p><p></p><p></p><p class="mute"></p>';const p=d.children;
+p[0].textContent=(k+1)+". "+o.q[0];p[1].firstChild.textContent=o.q[1];p[2].className=r.ok?"tag-ok":"tag-no";p[2].textContent=r.ok?"Верно":r.pick===null?"Нет ответа":"Ошибка";
+p[3].textContent="Правильный ответ: "+o.q[2]+(r.pick&&!r.ok?" (ваш ответ: "+r.pick+")":"");p[4].textContent=o.q[6];$("rv").append(d)});
+if(p>=70)confetti()}
+function confetti(){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;const c=$("conf"),x=c.getContext("2d");c.width=innerWidth;c.height=innerHeight;
+const cols=["#ffb703","#1b7f4b","#e4572e","#4f7cff","#ffffff"],P=Array.from({length:140},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.5,w:6+Math.random()*6,h:8+Math.random()*8,vx:-1.5+Math.random()*3,vy:2+Math.random()*4,r:Math.random()*6,vr:-.2+Math.random()*.4,c:cols[Math.floor(Math.random()*cols.length)]}));
+let f=0;(function a(){x.clearRect(0,0,c.width,c.height);P.forEach(q=>{q.x+=q.vx;q.y+=q.vy;q.r+=q.vr;x.save();x.translate(q.x,q.y);x.rotate(q.r);x.fillStyle=q.c;x.fillRect(-q.w/2,-q.h/2,q.w,q.h);x.restore()});if(++f<220)requestAnimationFrame(a);else x.clearRect(0,0,c.width,c.height)})()}
+document.addEventListener("keydown",e=>{if($("play").hidden||locked||e.ctrlKey||e.metaKey)return;const k="1234".indexOf(e.key);const l="abcd".indexOf(e.key.toLowerCase());const n=k>=0?k:l;if(n>=0&&order[i].opts[n]!==undefined)pick(order[i].opts[n])});
+$("go").onclick=start;$("again").onclick=start;$("nx").onclick=next;
+$("chg").onclick=()=>{show("start");$("nm").focus();$("nm").select()};
+$("key").onclick=()=>{const h=$("rv").hidden;$("rv").hidden=!h;$("key").textContent=h?"Скрыть разбор":"Разбор всех вопросов"};
+$("cp").onclick=()=>{const t=name+": "+score+" из "+Q.length+" в Business English Quiz (Units 1, 3, 5)";const b=$("cp");const ok=()=>{b.textContent="Скопировано";setTimeout(()=>b.textContent="Скопировать результат",1800)};
+try{navigator.clipboard.writeText(t).then(ok,()=>{b.textContent=t})}catch(e){b.textContent=t}};
+</script>
+</body>
+</html>
